@@ -24,4 +24,8 @@ You have to specify the parameter _f_, for the name of the old file name.<br />
 And the parameter _n_, for the new name.<br />
 ex: `/fileSystem.php?o=RN&d=My+Old+Named+File&n=My+Brand+New+File`
 ## COMPRESS
+This is for compressing and downloading a file or folder <br />
+You have to specify the parameter _c_, for the name of the file or directory to compress.<br />
+And the parameter _r_, for the name of the compressed file (**add at the end _.zip_**).<br />
+ex: `/fileSystem.php?o=COMPRESS&c=Downloadable+Folder&r=Compressed+Folder.zip`
 ## UPL_FILE
