@@ -29,3 +29,15 @@ You have to specify the parameter _c_, for the name of the file or directory to 
 And the parameter _r_, for the name of the compressed file (**add at the end _.zip_**).<br />
 ex: `/fileSystem.php?o=COMPRESS&c=Downloadable+Folder&r=Compressed+Folder.zip`
 ## UPL_FILE
+This is for uploading files
+You need to redirect from a form with a file picker with name _fileToUpload_, this form need to have the method _post_, and the action url must be set to _fileSystem.php?o=UPL_FILE_.
+form ex: `<form method="post" action="fileSystem.php?o=UPL_FILE"><input type="file" name="fileToUpload" /><button type="submit">Upload</button</form>`
+
+***
+
+## tab
+This is an optional parameter, if you specify this, _$_SESSION["tab"]_ will be set to the number you specify. This is used by the main web page, for selecting a specific tab page.<br />
+ex: `&tab=1`
+## returnTo
+This is an optional parameter, if you specify this, after doing the operation specified, you will be redirected to the specified page.<br />
+ex: `&returnTo=index.php`
